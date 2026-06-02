@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adoção</title>
+
+    <link rel="stylesheet" href="gatinhos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+
+</head>
+
+<body class="adocao">
+
+    <header class="adota">
+
+        <div>
+            <h1>Adote seu gatinho!</h1>
+        </div>
+
+        <nav>
+
+            <ul>
+               <li><a href="index.html">Início</a></li>
+                <li><a href="adocao.html">Adote</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="contato.html">Contato</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+        </div>
+
+    </header>
+
+    <main>
+
+        <section class="AdotaA">
+            <h2>Encontre o seu gatinho!</h2>
+        </section>
+
+        <form class="container-busca">
+            <input type="text" class="campo-busca" placeholder="Busque por um gatinho, raça ou idade...">
+            <button type="submit" class="botao-busca">
+                <i class="fa-solid fa-paw"></i>
+            </button>
+        </form>
+
+        <section class="feed-gatinhos">
+            <a href="escolhido.html" target="_blank" class="card-gatinho">
+                <img class="gatinho" src="imagem.principal/gatinho1.png"> </a>
+
+            <a href="escolhido.html" target="_blank" class="card-gatinho">
+                <img class="gatinho" src="imagem.principal/Joãozinho.png"> </a>
+            <a href="escolhido.html" target="_blank" class="card-gatinho">
+                <img class="gatinho" src="imagem.principal/Valetine.png"> </a>
+
+        </section>
+
+        <section class="AdotaB">
+            <h2>Agora perto de você!</h2>
+        </section>
+
+        <section class="feed-gatinhos2">
+            <img class="gatinho" src="imagem.principal/Tereza.png">
+            <img class="gatinho" src="imagem.principal/Franjinha.png">
+            <img class="gatinho" src="imagem.principal/Dona Graça.png">
+        </section>
+
+        <section class="tabela-wrap">
+            <h2>Gatinhos disponíveis</h2>
+            <table class="tabela-gatinhos">
+                <thead>
+                    <tr>
+                        <th>Nome</th>
+                        <th>Raça</th>
+                        <th>Idade</th>
+                        <th>Cor</th>
+                        <th>Sexo</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Gisele</td>
+                        <td>SRD</td>
+                        <td>1 ano</td>
+                        <td>Laranja</td>
+                        <td>Fêmea</td>
+                    </tr>
+                    <tr>
+                        <td>Joãozinho</td>
+                        <td>SRD</td>
+                        <td>6 meses</td>
+                        <td>Preto e branco</td>
+                        <td>Macho</td>
+                    </tr>
+                    <tr>
+                        <td>Valentine</td>
+                        <td>SRD</td>
+                        <td>2 anos</td>
+                        <td>Cinza</td>
+                        <td>Fêmea</td>
+                    </tr>
+                    <tr>
+                        <td>Tereza</td>
+                        <td>Persa</td>
+                        <td>3 anos</td>
+                        <td>Branca</td>
+                        <td>Fêmea</td>
+                    </tr>
+                    <tr>
+                        <td>Franjinha</td>
+                        <td>SRD</td>
+                        <td>8 meses</td>
+                        <td>Amarelo</td>
+                        <td>Macho</td>
+                    </tr>
+                    <tr>
+                        <td>Dona Graça</td>
+                        <td>Siamês</td>
+                        <td>4 anos</td>
+                        <td>Caramelo</td>
+                        <td>Fêmea</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <div class="popup" id="popupMss">
+            <button class="fechar-popup" onclick="document.getElementById('popupWhats').style.display='none'">✕</button>
+            <p>Quer adotar ou tirar dúvidas?</p>
+            <button class="botao-whatsapp" onclick="enviarWhatsApp()">
+                <i class="fa-brands fa-whatsapp"></i> Fale no WhatsApp
+            </button>
+        </div>
+
+        <script src="direciona.js"></script>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Felivida. Todos os direitos reservados.</p>
+    </footer>
+
+
+</body>
+
+</html>

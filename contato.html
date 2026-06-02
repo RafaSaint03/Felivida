@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fale conosco!</title>
+
+    <link rel="stylesheet" href="gatinhos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+</head>
+
+<body class="contato">
+    <header>
+        <h1>Fale conosco!</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="adocao.html">Adote</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="contato.html">Contato</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <div class="deixa-de-lado">
+
+            <div class="dados">
+
+                <label for="nome">Nome
+                </label>
+                <input type="text" id="nome" placeholder="Seu nome completo">
+
+                <label for="email">E-mail</label>
+                <input type="email" id="email" placeholder="seu@email.com">
+
+                <label for="assunto">Assunto</label>
+                <select id="assunto">
+                    <option value="">Selecione um assunto</option>
+                    <option>Quero adotar um gatinho</option>
+                    <option>Sou uma ONG e quero me cadastrar</option>
+                    <option>Outro</option>
+                </select>
+
+                <label for="mensagem">Mensagem</label>
+                <textarea id="mensagem" placeholder="Conte-nos como podemos ajudar..."></textarea>
+
+                <button type="button">Enviar mensagem!</button>
+            </div>
+
+            <div class="infos">
+                <h2>Outras formas de contato</h2>
+
+                <div class="bloquinho">
+                    <div class="circulo">
+                     <i class="fa-solid fa-paw"></i>
+
+                    </div>
+                 <div>
+                        <strong>E-mail:</strong>
+                        <p>contato@felivida.com.br</p>
+                    </div>
+                </div>
+
+                <div class="bloquinho">
+                    <div class="circulo">
+                    <i class="fa-solid fa-paw"></i>
+                </div>
+                    <div>
+                        <strong>WhatsApp:</strong>
+                        <p>(81) 9 9999-9999</p>
+                    </div>
+                </div>
+
+                <div class="bloquinho">
+                    <div class="circulo">
+                   <i class="fa-solid fa-paw"></i>
+                    </div>
+                    <div>
+                        <strong>Para ONGs:</strong>
+                        <p>ongs@felivida.com.br</p>
+                    </div>
+                </div>
+
+                <div class="bloquinho">
+                    <div class="circulo">
+                    <i class="fa-solid fa-paw"></i>
+
+                    </div>
+                <div>
+                        <strong>Horário de atendimento:</strong>
+                        <p>Segunda a sábado, das 9h às 18h.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="complementares">
+
+            <p> Sua mensagem é importante para nós. <strong> Respondemos todas as dúvidas com cuidado e atenção!</strong> </p>
+            <h2>Perguntas frequentes </h2>
+
+            <h3> Como funciona o processo de adoção? </h3>
+            <p>O processo é simples: você escolhe um gatinho disponível, preenche o formulário de interesse e nossa
+                equipe entra em contato para agendar o encontro.</p>
+
+            <h3>A adoção tem algum custo? </h3>
+            <p>A plataforma é gratuita para adotantes. Algumas ONGs podem solicitar uma contribuição simbólica para
+                cobrir custos veterinários.</p>
+
+            <h3>Posso adotar se moro em apartamento? </h3>
+            <p>Sim! Gatos se adaptam muito bem a apartamentos. Cada ONG avalia o perfil do adotante individualmente.
+            </p>
+        </div>
+    </main>
+
+
+</body>
+
+
+</main>
+<div class="popup" id="popupMss">
+    <button class="fechar-popup" onclick="document.getElementById('popupWhats').style.display='none'">✕</button>
+    <p>Quer adotar ou tirar dúvidas?</p>
+    <button class="botao-whatsapp" onclick="enviarWhatsApp()">
+        <i class="fa-brands fa-whatsapp"></i> Fale no WhatsApp
+    </button>
+</div>
+
+<script src="direciona.js"></script>
+
+<footer>
+    <p>© 2026 Felivida. Todos os direitos reservados.</p>
+</footer>
+
+</body>
+
+</html>

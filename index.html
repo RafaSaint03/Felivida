@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mundo dos Gatinhos</title>
+
+    <link rel="stylesheet" href="gatinhos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+
+</head>
+
+<body>
+
+    <header>
+        <h1>Felivida</h1>
+
+        <nav>
+
+            <ul>
+                <li><a href="adocao.html">Adote</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="contato.html">Contato</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="blocoA">
+            <div class="texto">
+                <h2>Encontre o seu <br>
+                    companheiro felino</h2>
+                <p>Aqui ajudamos você a encontrar seu gatinho!</p>
+            </div>
+            <img class="Gato1" src="imagem.principal/gato&mulher.jpg">
+        </section>
+
+        <section class="blocoB">
+            <img class="Gato2" src="imagem.principal/gato&homem.jpg">
+            <div class="texto">
+                <h2>Nossa missão é levar miauamor aos lares brasileiros...</h2>
+                <p>Somos o seu intermédio com mais de 100 ONGs e casas de bichinhos de todo o Brasil!</p>
+            </div>
+        </section>
+
+        <section class="parceiros">
+            <div class="sites">
+                <h2>Rede de carinho &lt;3 </h2>
+                        <p>Visite sites como o nosso!</p>
+
+                        <a href="https://adotapet.recife.pe.gov.br/" target="_blank">
+                            <img class="AdotaPET" src="imagem.principal/logo-adota-pet.svg"> </a>
+                        
+                            <a href="https://www.viumeupet.com.br/adocao?gad_source=1&gad_campaignid=21291023674&gbraid=0AAAAABih700fs0bYB6thWPGsnE060bjU4&gclid=Cj0KCQjw2_TQBhCnARIsAF3-XhzNBJIwFvBhvuRVeAJ0baEWdXABm3i97ZtmLWgGUXBUHyTimSo5HcQaAqFlEALw_wcB"
+                            target="_blank">
+                            <img class="Viu Meu Pet" src="imagem.principal/logo-viu-meu-pet.svg"> </a>
+                       
+                            <a href="https://adotar.com.br/adocao-de-animais/gato/recife-pe" target="_blank">
+                            <img class="Adoção de Gatos" src="imagem.principal/logo-adotar.png"> </a>
+
+            </div>
+        </section>
+
+        <div class="popup" id="popupMss">
+            <button class="fechar-popup" onclick="document.getElementById('popupWhats').style.display='none'">✕</button>
+            <p>Quer adotar ou tirar dúvidas?</p>
+            <button class="botao-whatsapp" onclick="enviarWhatsApp()">
+                <i class="fa-brands fa-whatsapp"></i> Fale no WhatsApp
+            </button>
+        </div>
+
+        <script src="direciona.js"></script>
+
+    </main>
+    <footer>
+        <p>© 2026 Felivida. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+
+</html>
